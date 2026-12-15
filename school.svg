@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420">
+<defs>
+<pattern id="arch" width="42" height="90" patternUnits="userSpaceOnUse"><path d="M6 90V48Q6 32 21 25Q36 32 36 48V90" fill="#205747"/></pattern>
+<g id="tree"><path d="M0 0Q-54 0 0-140Q54 0 0 0" fill="#56836b"/><path d="M0 20V-86M0-20l-14-17M0-33l12-18" fill="none" stroke="#163e34" stroke-width="3"/></g></defs>
+<path d="M45 367V212a205 205 0 01410 0v155" fill="#dde8dc"/>
+<circle cx="332" cy="116" r="48" fill="#ecb05a"/>
+<path d="M45 249q100-125 231-8t179-34v155H45" fill="#abc9ae"/>
+<path d="M110 288V131h24v157" fill="#fff3cf"/><path fill="#235446" d="M103 145l19-68 19 68zm0 15h38v8h-38z"/>
+<path d="M185 230C136 160 238 145 250 98c12 47 114 62 65 132" fill="#276553"/>
+<path d="M250 103v-25" stroke="#205747" stroke-width="3"/><path d="M246 65a11 11 0 0015 12 12 12 0 11-15-12" fill="#996019"/>
+<path d="M62 249h376v110H62" fill="#f4d397"/><path fill="url(#arch)" d="M64 270h372v90H64"/>
+<path d="M165 218h170v142H165" fill="#fff1cf"/><path d="M154 218h192v12H154M47 247h118v10H47M335 247h118v10H335" fill="#173d32"/>
+<path d="M196 360v-52q0-43 54-65 54 22 54 65v52" fill="#dda253"/><path d="M208 360v-52q0-33 42-52 42 19 42 52v52" fill="#19493d"/>
+<use href="#tree" x="53" y="350"/><use href="#tree" x="432" y="352"/><use href="#tree" transform="translate(465 357) scale(.68)"/>
+<path d="M10 375q108-43 226-7t254-5v17H10" fill="#205747"/><path d="M216 360h68l51 42H165" fill="#edca8e"/>
+</svg>
